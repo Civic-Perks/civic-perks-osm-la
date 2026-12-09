@@ -1,0 +1,57 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "LA",
+  "name": "Laos"
+ },
+ "at": "2026-12-09T20:12:41Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 27692,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11740,
+   "bytes": 899785,
+   "south": 13.9178,
+   "north": 17.9673
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11523,
+   "bytes": 899725,
+   "south": 17.9672,
+   "north": 19.8947
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 4429,
+   "bytes": 349048,
+   "south": 19.8946,
+   "north": 22.486
+  }
+ ],
+ "bytes": 2148558,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 6613,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 6613,
+    "bytes": 612788,
+    "south": 13.9201,
+    "north": 22.5169
+   }
+  ],
+  "bytes": 612788
+ },
+ "repository": "civic-perks-osm-la",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
