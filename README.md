@@ -4,8 +4,9 @@ The named places and the cities of **Laos** (LA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 27,692 places in 3 part(s) of this repository
-- 6,613 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 27,705 places in 3 part(s) of this repository
+- 6,614 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 821 transport stops and 20 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **16 cities**, **122 towns** and 6,475 smaller settlements, 6,613 rows in all:
+The cities and towns this repository names — **16 cities**, **122 towns** and 6,476 smaller settlements, 6,614 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |

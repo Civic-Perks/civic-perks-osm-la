@@ -1,25 +1,25 @@
 {
  "schema": "civic-perks.osm-places/cell/1../index/1",
- "at": "2026-12-10T10:03:46.091Z",
+ "at": "2026-12-23T02:39:32.028Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "© OpenStreetMap contributors",
  "counts": {
   "cities": 0,
   "placesRead": 0,
-  "places": 27692,
-  "cells": 6373,
+  "places": 27705,
+  "cells": 6358,
   "withoutKind": 0,
   "droppedByCellCap": 0,
   "unchangedCells": 0,
   "countries": 1,
-  "placesFromCountries": 27692
+  "placesFromCountries": 27705
  },
  "countries": [
   "LA"
  ],
  "grid": "0.01 degrees; a file is named south,west,north,east",
- "largestBytes": 68328,
+ "largestBytes": 68507,
  "largestFile": "17.96,102.60,17.97,102.61.json",
  "maxBytes": 1000000,
  "merged": false
